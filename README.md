@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/vanshyeole2291/DSA/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/vanshyeole2291/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/vanshyeole2291/DSA/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/vanshyeole2291/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/vanshyeole2291/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/vanshyeole2291/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/vanshyeole2291/DSA/tree/master/0075-sort-colors) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/vanshyeole2291/DSA/tree/master/0054-spiral-matrix) |
 | [0657-robot-return-to-origin](https://github.com/vanshyeole2291/DSA/tree/master/0657-robot-return-to-origin) |
 | [1920-build-array-from-permutation](https://github.com/vanshyeole2291/DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/vanshyeole2291/DSA/tree/master/1929-concatenation-of-array) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/vanshyeole2291/DSA/tree/master/0054-spiral-matrix) |
 | [1672-richest-customer-wealth](https://github.com/vanshyeole2291/DSA/tree/master/1672-richest-customer-wealth) |
 ## Bit Manipulation
 |  |
