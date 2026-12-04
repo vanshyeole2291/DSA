@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/vanshyeole2291/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/vanshyeole2291/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/vanshyeole2291/DSA/tree/master/0056-merge-intervals) |
+| [0059-spiral-matrix-ii](https://github.com/vanshyeole2291/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/vanshyeole2291/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vanshyeole2291/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/vanshyeole2291/DSA/tree/master/0118-pascals-triangle) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/vanshyeole2291/DSA/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/vanshyeole2291/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0657-robot-return-to-origin](https://github.com/vanshyeole2291/DSA/tree/master/0657-robot-return-to-origin) |
 | [1920-build-array-from-permutation](https://github.com/vanshyeole2291/DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/vanshyeole2291/DSA/tree/master/1929-concatenation-of-array) |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/vanshyeole2291/DSA/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/vanshyeole2291/DSA/tree/master/0059-spiral-matrix-ii) |
 | [1672-richest-customer-wealth](https://github.com/vanshyeole2291/DSA/tree/master/1672-richest-customer-wealth) |
 ## Bit Manipulation
 |  |
