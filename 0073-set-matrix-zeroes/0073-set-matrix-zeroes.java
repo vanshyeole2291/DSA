@@ -14,9 +14,9 @@ class Solution {
                 }
             }
         }
-
+        
         for(int i=0;i<r;i++){
-            for(int j = 0;j<c;j++){
+            for(int j=0;j<c;j++){
                 if(row[i]==1 || col[j]==1){
                     matrix[i][j]=0;
                 }
