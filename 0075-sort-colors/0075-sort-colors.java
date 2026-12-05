@@ -18,7 +18,6 @@ class Solution {
                 nums[high] = nums[mid];
                 nums[mid]=temp;
                 high--;
-                
             }
         }
     }
