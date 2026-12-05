@@ -1,6 +1,6 @@
 class Solution {
     public List<List<Integer>> generate(int numRows) {
-        List<List<Integer>> tr = new ArrayList<>();
+        List<List<Integer>> ans  = new ArrayList<>();
 
         for(int i=0;i<numRows;i++){
             List<Integer> row = new ArrayList<>();
@@ -8,12 +8,12 @@ class Solution {
                 if(j==0 || j==i){
                     row.add(1);
                 }else{
-                    List<Integer> pr = tr.get(i-1);
-                    row.add(pr.get(j-1)+pr.get(j));
+                    int sum=ans.get(i-1).get(j-1)+ans.get(i-1).get(j);
+                    row.add(sum);
                 }
             }
-            tr.add(row);
+            ans.add(row);
         }
-        return tr;
+        return ans;
     }
 }
