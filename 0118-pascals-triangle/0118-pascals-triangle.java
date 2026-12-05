@@ -8,7 +8,7 @@ class Solution {
                 if(j==0 || j==i){
                     row.add(1);
                 }else{
-                    int sum=ans.get(i-1).get(j-1)+ans.get(i-1).get(j);
+                    int sum = ans.get(i-1).get(j-1)+ans.get(i-1).get(j);
                     row.add(sum);
                 }
             }
