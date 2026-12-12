@@ -459,9 +459,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/vanshyeole2291/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0206-reverse-linked-list](https://github.com/vanshyeole2291/DSA/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/vanshyeole2291/DSA/tree/master/0707-design-linked-list) |
 ## Design
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/vanshyeole2291/DSA/tree/master/0707-design-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/vanshyeole2291/DSA/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
