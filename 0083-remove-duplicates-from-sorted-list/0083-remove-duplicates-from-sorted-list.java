@@ -13,12 +13,12 @@ class Solution {
         if(head==null){
             return null;
         }
-        ListNode temp = head;
-        while(temp.next!=null){
-            if(temp.val == temp.next.val){
-                temp.next =temp.next.next;
+        ListNode curr =head;
+        while(curr.next!=null){
+            if(curr.val == curr.next.val){
+                curr.next = curr.next.next;
             }else{
-                temp = temp.next;
+                curr = curr.next;
             }
         }
         return head;
