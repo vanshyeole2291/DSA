@@ -455,4 +455,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/vanshyeole2291/DSA/tree/master/0042-trapping-rain-water) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/vanshyeole2291/DSA/tree/master/0707-design-linked-list) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/vanshyeole2291/DSA/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
