@@ -15,7 +15,7 @@
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> list = new ArrayList();
+        List<Integer> list = new ArrayList<>();
         if(root==null) return list;
 
         list.addAll(inorderTraversal(root.left));
