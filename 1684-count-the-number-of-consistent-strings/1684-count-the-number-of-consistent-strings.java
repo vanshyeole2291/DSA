@@ -1,22 +1,23 @@
 class Solution {
     public int countConsistentStrings(String allowed, String[] words) {
-        HashSet<Character> set = new HashSet<>();
-        for(char ch: allowed.toCharArray()){
-            set.add(ch);
+        Set<Character> set = new HashSet<>();
+
+        for(char c: allowed.toCharArray()){
+            set.add(c);
         }
-    int c=0;
-        for(String w : words){
-            boolean valid =true;
-            for(char ch : w.toCharArray()){
-                if(!set.contains(ch)){
-                    valid=false;
+        int ans=0;
+
+        for(String word: words){
+            boolean s = true;
+            for(char c : word.toCharArray()){
+                if(!set.contains(c)){
+                    s=false;
                 }
-                
             }
-            if(valid ==true){
-                    c++;
-                }
+            if(s==true){
+                ans++;
+            }
         }
-        return c;
+        return ans;
     }
 }
