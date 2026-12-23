@@ -5,7 +5,7 @@ class Solution {
             map.put(c,map.getOrDefault(c,0)+1);
         }
 
-        for(char c : ransomNote.toCharArray()){
+        for(char c:ransomNote.toCharArray()){
             if(map.getOrDefault(c,0)==0){
                 return false;
             }
