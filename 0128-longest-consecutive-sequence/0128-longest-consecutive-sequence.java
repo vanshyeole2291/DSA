@@ -4,18 +4,18 @@ class Solution {
         for(int n:nums){
             set.add(n);
         }
-        int m=0;
-        for(int n:set){
+        int ans=0;
+        for(int n: set){
             if(!set.contains(n-1)){
                 int curr=n;
                 int streak=1;
                 while(set.contains(curr+1)){
-                    streak++;
                     curr++;
+                    streak++;
                 }
-                m=Math.max(m,streak);
-            }
+                ans=Math.max(ans,streak);
+            }  
         }
-        return m;
+        return ans;
     }
 }
