@@ -1,11 +1,13 @@
 class Solution {
     public int firstUniqChar(String s) {
-        int[] f = new int[26];
-        for(int i=0;i<s.length();i++){
-            f[s.charAt(i)-'a']++;
+        Map<Character,Integer> map = new HashMap<>();
+        for(char c: s.toCharArray()){
+            map.put(c,map.getOrDefault(c,0)+1);
         }
+
         for(int i=0;i<s.length();i++){
-            if(f[s.charAt(i)-'a']==1){
+            char c = s.charAt(i);
+            if(map.getOrDefault(c,0)==1){
                 return i;
             }
         }
