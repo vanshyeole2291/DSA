@@ -10,10 +10,9 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        if(head==null){
-            return null;
-        }
-        ListNode curr =head;
+        if(head==null) return null;
+        ListNode curr = head;
+
         while(curr.next!=null){
             if(curr.val==curr.next.val){
                 curr.next = curr.next.next;
