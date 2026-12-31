@@ -14,22 +14,24 @@ class Solution {
 
         ListNode dummy = new ListNode(0);
         dummy.next = head;
-        ListNode prev = dummy;
+        ListNode before = dummy;
 
-        // 1. Move prev to the node right BEFORE 'left'
-        for (int i = 1; i < left; i++) {
-            prev = prev.next;
+        for(int i=1;i<left;i++){
+            before = before.next;
+        }
+        ListNode first = before.next;
+        ListNode prev =null;
+        ListNode curr = first;
+
+        for(int i=0;i<right-left+1;i++){
+            ListNode next = curr.next;
+            curr.next = prev;
+            prev =curr;
+            curr = next;
         }
 
-        ListNode curr = prev.next; 
-
-
-        for (int i = 0; i < right - left; i++) {
-            ListNode temp = curr.next;
-            curr.next =temp.next;
-            temp.next=prev.next;
-            prev.next = temp;
-        }
+        first.next = curr;
+        before.next = prev;
 
         return dummy.next;
     }
