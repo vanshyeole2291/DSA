@@ -22,21 +22,22 @@ class Solution {
         q.offer(root);
 
         while(!q.isEmpty()){
-            int s = q.size();
-            List<Integer> l = new ArrayList<>();
+            int size = q.size();
+            List<Integer> level = new ArrayList<>();
 
-            for(int i=0;i<s;i++){
-            TreeNode curr =q.poll();
-            l.add(curr.val);
+            for(int i=0;i<size;i++){
+                TreeNode node = q.poll();
+                level.add(node.val);
 
-            if(curr.left!=null){
-                q.offer(curr.left);
+                if(node.left!=null){
+                    q.offer(node.left);
+                }
+                
+                if(node.right!=null){
+                    q.offer(node.right);
+                }
             }
-            if(curr.right!=null){
-                q.offer(curr.right);
-            }
-            }
-            result.add(l);
+            result.add(level);
         }
         return result;
     }
