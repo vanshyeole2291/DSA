@@ -14,17 +14,17 @@
  * }
  */
 class Solution {
-    int d =0;
+    int diameter=0;
     public int diameterOfBinaryTree(TreeNode root) {
         solve(root);
-        return d;
+        return diameter;        
     }
-    int solve(TreeNode root){
-        if(root==null) return 0;
-
-        int l = solve(root.left);
-        int r = solve(root.right);
-        d = Math.max(d,l+r);
+    int solve(TreeNode node){
+        if(node==null) return 0;
+        int l  = solve(node.left);
+        int r  = solve(node.right);
+        diameter= Math.max(diameter,l+r);
         return 1+Math.max(l,r);
     }
+    
 }
