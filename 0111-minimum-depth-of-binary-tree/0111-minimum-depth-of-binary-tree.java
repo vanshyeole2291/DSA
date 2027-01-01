@@ -15,14 +15,13 @@
  */
 class Solution {
     public int minDepth(TreeNode root) {
-        if(root == null){
-            return 0;
-        }
-        int left = minDepth(root.left);
-        int right = minDepth(root.right);
+        if(root==null) return 0;
+
+        int l = minDepth(root.left);
+        int r = minDepth(root.right);
         if(root.left==null || root.right==null){
-            return 1+Math.max(left,right);
+            return 1+Math.max(l,r);
         }
-        return 1+ Math.min(left,right);
+        return 1+Math.min(l,r);
     }
 }
